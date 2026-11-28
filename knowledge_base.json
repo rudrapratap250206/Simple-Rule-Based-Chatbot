@@ -1,0 +1,45 @@
+
+{
+    "knowledge": [
+        {
+            "keywords": ["python", "python language"],
+            "answer": "Python is a high-level, interpreted programming language known for its simple syntax and readability."
+        },
+        {
+            "keywords": ["machine learning", "ml"],
+            "answer": "Machine Learning is a branch of Artificial Intelligence that allows computers to learn from data and make predictions."
+        },
+        {
+            "keywords": ["artificial intelligence", "ai"],
+            "answer": "Artificial Intelligence is the ability of machines to perform tasks that normally require human intelligence."
+        },
+        {
+            "keywords": ["html"],
+            "answer": "HTML stands for HyperText Markup Language. It is used to structure content on web pages."
+        },
+        {
+            "keywords": ["css"],
+            "answer": "CSS stands for Cascading Style Sheets. It is used to style and design web pages."
+        },
+        {
+            "keywords": ["java"],
+            "answer": "Java is an object-oriented, class-based programming language designed to be platform-independent."
+        },
+        {
+            "keywords": ["database", "dbms"],
+            "answer": "DBMS stands for Database Management System. It is software used to store, manage and retrieve data efficiently."
+        },
+        {
+            "keywords": ["algorithm"],
+            "answer": "An algorithm is a finite sequence of well-defined steps used to solve a particular problem."
+        },
+        {
+            "keywords": ["data structure"],
+            "answer": "A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently."
+        },
+        {
+            "keywords": ["operating system", "os"],
+            "answer": "An Operating System is system software that manages computer hardware, software resources and provides services to applications."
+        }
+    ]
+}

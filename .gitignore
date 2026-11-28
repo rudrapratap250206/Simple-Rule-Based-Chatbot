@@ -1,0 +1,9 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Ignore personal conversation logs
+data/conversation_history.jsonl
